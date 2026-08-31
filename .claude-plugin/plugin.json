@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "pixel-design-websites",
+  "displayName": "Pixel Design: Sites que Vendem",
+  "version": "1.0.0",
+  "description": "Projete e construa sites que o cliente paga: site de negocio local, pagina de marca de conteudo e pagina de anuncio. Traz 16 direcoes de estilo com paletas e pares de fontes reais, a lista das nove caixas cobrada por venda e nao por beleza, as leis anti-padrao e a troca de cliente que reconstroi o site inteiro para o proximo negocio. Adaptado ao mercado brasileiro: WhatsApp como acao de dinheiro, precos em reais, sinais de confianca e regras de conselho do Brasil.",
+  "author": {
+    "name": "Gabriel Miranda",
+    "url": "https://comunidadepixel.com"
+  },
+  "homepage": "https://comunidadepixel.com",
+  "repository": "https://github.com/gabriel-miranda7/pixel-design-websites",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "site",
+    "landing-page",
+    "negocio-local",
+    "freelancer",
+    "tipografia",
+    "paleta-de-cores",
+    "agencia",
+    "portugues",
+    "brasil"
+  ]
+}

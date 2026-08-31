@@ -1,0 +1,17 @@
+ID Paleta,Nome Da Paleta,Surface,Raised,Ink,Muted,Accent,Texto Sobre Accent,Modo,Notas
+P01,Pátio Âmbar,#F4F1EC,#E5E0D6,#14161A,#5E6269,#F2A20C,#14161A,claro,Âmbar é a única cor alta da página. Um botão por tela recebe ela e mais nada.
+P02,Sala Verde-Água,#FBFAF7,#EDF1EE,#16211F,#616F6B,#0E6E62,#FFFFFF,claro,O verde-água passa de 5.5:1 com texto branco. Mantenha fora de preenchimento grande. Só botão e uma régua.
+P03,Preto Molhado,#0B0D10,#14181D,#F2F5F8,#8A939D,#3FA9F5,#0B0D10,escuro,"Superfície escura, então Ink é a cor do texto. Azul gelo no botão de agendar e no ponto ativo da galeria, em nenhum outro lugar."
+P04,Magnésio Ácido,#101114,#1A1C21,#F5F3EE,#8B8D94,#C9DB2E,#101114,escuro,"Amarelo ácido sobre quase preto. Um botão, um estado ativo. Nunca como texto de corpo."
+P05,Argila e Osso,#F7F3EF,#EDE4DC,#2B221D,#736256,#9A5B3D,#FFFFFF,claro,A argila passa de 5:1 com texto branco. Deixe as fotos carregarem o resto da cor.
+P06,Tijolo e Creme,#FDF8F0,#F2E7D6,#241C14,#76644F,#A8341F,#FFFFFF,claro,"A foto de comida fornece a cor, então a interface fica lisa. Tijolo no botão de pedir."
+P07,Papel Marinho,#FFFFFF,#F1F4F8,#101827,#5B6779,#123A6B,#FFFFFF,claro,Marinho é a única cor. Nada de degradê. Uma régua de 1px em #E2E7EE é permitida em tabela e linha de preço.
+P08,Floresta e Osso,#FBFAF5,#E9EEE2,#1A2114,#616D57,#2E6B2A,#FFFFFF,claro,"Verde floresta sobre osso. O serviço é sazonal, a paleta não deve ser. Mantenha igual o ano inteiro."
+P09,Latão e Pedra,#FCFAF7,#EFEAE2,#16202B,#5E6977,#8A6A2F,#FFFFFF,claro,Latão em réguas e num botão. As fotos do imóvel é que são a cor.
+P10,Galeria Ocre,#FFFFFF,#F2F1EE,#0C0C0C,#6F6C66,#A85C13,#FFFFFF,claro,Quase monocromática de propósito. O ocre aparece no máximo duas vezes no site inteiro.
+P11,Van Azul,#FFFFFF,#EDF2F7,#0F1720,#5A6672,#C24A16,#FFFFFF,claro,"Superfícies em cinza frio, ação em laranja quente. O link do telefone usa Ink, o botão usa Accent."
+P12,Papel Elétrico,#FAFAF8,#ECEEF2,#0B0B0C,#676B71,#1F3FE8,#FFFFFF,claro,Um azul elétrico só. Os links recebem ele e o botão de assinar recebe ele. Mais nada.
+P13,Vermelho de Gráfica,#FBF9F4,#F0EBE0,#111111,#6E6A62,#B3231F,#FFFFFF,claro,"Um vermelho de impressão, não um vermelho de web. Só no texto de apoio do título e no botão de assinar."
+P14,Registro Oliva,#F6F5F1,#E7E6DF,#17181A,#646661,#4E6B2F,#FFFFFF,claro,"Oliva se lê como trabalho em andamento, não como corporativo. Código e números ficam em Ink."
+P15,Verde Siga,#FFFFFF,#F3F5F4,#0D1211,#5C6664,#0E7C4A,#FFFFFF,claro,"Verde quer dizer siga, e mais nada na página é verde. Teste a cor do botão contra um controle antes de trocar."
+P16,Noite Violeta,#08070B,#131220,#F3F1FA,#918CA6,#5B3FE0,#FFFFFF,escuro,"Superfície escura, ação violeta, Ink como cor do texto. Não adicione um segundo degradê."
