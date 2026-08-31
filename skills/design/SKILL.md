@@ -62,9 +62,13 @@ Não são preferências. Quebrou uma, o build é reprovado.
    vende o corpo em doze semanas. Ninguém compra a marca da telha nem a lista de aparelhos.
    `nichos.csv` traz o resultado de cada nicho na coluna `Compra Este Resultado` e a
    armadilha em `Nunca Venda Isto`.
-2. **Pergunte antes de construir.** Rode as perguntas de `references/01-briefing-e-perguntas.md`,
-   depois ofereça exatamente três direções de estilo e pare. Nada de construir até o operador
-   escolher.
+2. **O portão do briefing se atravessa com resposta, não com chute.** As sete perguntas de
+   `references/01-briefing-e-perguntas.md` podem ser respondidas na conversa ou por escrito, num
+   `briefing.md` na raiz do projeto. No modo padrão você pergunta, depois oferece exatamente três
+   direções de estilo e para, e não constrói até o operador escolher. No modo rápido
+   (`references/00-modo-rapido.md`) você deduz o que a linha do nicho permite deduzir, escolhe uma
+   direção só, e leva para o fim as perguntas que sobraram. O que não muda nos dois: chute não
+   vira fato, e fato verificável não vira dedução.
 3. **Inter é proibida como fonte de corpo.** Os padrões do sistema, sem definir, também. Inter
    é o que toda página feita por IA usa por padrão e o comprador já lê isso como falso. Escolha
    um par de `fontes.csv`. Se o manual de marca do cliente exigir Inter, diga isso em voz alta
@@ -175,6 +179,7 @@ todos de uma vez.
 
 | Fase | Leia isto | Você sai com |
 |---|---|---|
+| 0. Modo rápido | `references/00-modo-rapido.md` | Só quando o modo rápido está ligado. Ele substitui as fases 1 e 2 |
 | 1. Briefing | `references/01-briefing-e-perguntas.md` | Um `cliente.md` preenchido e as sete perguntas respondidas |
 | 2. Escolha do estilo | `references/02-escolha-do-estilo.md` | Três direções oferecidas, uma escolhida pelo operador |
 | 3. Build | `references/03-build.md` | Tokens, seções na ordem, slots de imagem, texto real |
@@ -184,13 +189,43 @@ todos de uma vez.
 | 7. Troca de cliente | `references/07-troca-de-cliente.md` | O mesmo build rodando para o próximo negócio |
 
 Não pule a fase 2. Construir antes de o operador escolher uma direção é como um site é refeito
-três vezes de graça.
+três vezes de graça. A exceção é o modo rápido, que não pula a escolha: ele a faz por você, diz em
+uma linha por quê, e avisa que trocar agora é barato.
+
+## Modo rápido
+
+O caminho de um comando só, para quando o operador não quer responder nada. Leia
+`references/00-modo-rapido.md` inteiro antes de usar.
+
+Entre neste modo quando o operador pedir (`--rapido`, "modo rápido", "sem perguntas", "já manda"),
+quando ele responder a primeira pergunta com impaciência, ou quando existir um `briefing.md` na
+raiz do projeto. Nesse último caso, avise em uma linha que vai no modo rápido e siga.
+
+O que ele faz: lê o `briefing.md` e a linha do nicho, deduz estilo, paleta, fontes, ordem das
+seções, ação de dinheiro, tom e ângulo do texto, escolhe uma direção só, constrói, e no fim declara
+em três blocos o que deduziu, o que não inventou, e como estão as nove caixas.
+
+Três coisas que ele não abre mão, e que fazem o modo ser seguro:
+
+1. **Fato verificável nunca é deduzido.** Telefone, WhatsApp, CNPJ, registro de conselho, endereço,
+   horários, preço, número de avaliações, anos de mercado, depoimento e garantia só entram vindos
+   do cliente. Faltando, o elemento sai da página e vira pendência. Nunca um número plausível.
+2. **Ele pergunta uma vez, no máximo três coisas**, e só as que travam: nome do negócio, cidade e
+   WhatsApp. Vindas do briefing, ele não pergunta nada.
+3. **Nicho com conselho de classe roda no modo padrão**, mesmo com `--rapido`. A lei 13 pede
+   confirmação por escrito, e nenhuma dedução substitui isso.
+
+O modo rápido corta a entrevista, não o padrão. As nove caixas, os slots de imagem, o `imagens.md`
+e todas as leis continuam valendo iguais.
 
 ## Começando um projeto
 
-1. Copie `templates/cliente.md` para a raiz do projeto como `cliente.md`.
-2. Faça as sete perguntas da fase 1 e preencha. Não deixe nada como chute. Se um fato for
-   desconhecido, escreva `DESCONHECIDO` e peça antes do build.
+1. Copie `templates/cliente.md` para a raiz do projeto como `cliente.md`. Se o operador já tiver o
+   material do cliente por escrito, `templates/briefing.md` é onde ele cola isso, e a existência de
+   um `briefing.md` liga o modo rápido.
+2. Faça as sete perguntas da fase 1 e preencha, ou leia o `briefing.md` e preencha a partir dele.
+   Não deixe nada como chute. Se um fato for desconhecido, escreva `DESCONHECIDO` e peça antes do
+   build.
 3. Consulte a linha do nicho em `nichos.csv`.
 4. Ofereça três direções com nomes, paletas e fontes. Pare e espere.
 5. Construa. `cliente.md` é o único lugar onde fatos do negócio moram. Nenhum nome, telefone,

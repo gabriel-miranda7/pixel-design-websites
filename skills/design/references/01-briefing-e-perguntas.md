@@ -12,8 +12,29 @@ Faça as perguntas. Espere respostas de verdade. Preencha `cliente.md`. Depois o
 direções. Qualquer coisa antes disso é opinião sua, e ninguém está pagando pela sua opinião
 ainda.
 
-Se o operador disser "faz qualquer coisa", pergunte assim mesmo. Entregue as sete perguntas
-como uma lista que ele responde em dois minutos. Resposta curta ganha de chute.
+Se o operador disser "faz qualquer coisa", entregue as sete perguntas como uma lista que ele
+responde em dois minutos. Resposta curta ganha de chute. Se ele insistir que não quer responder
+nada, isso é um pedido de modo rápido: vá para `00-modo-rapido.md` em vez de forçar a entrevista.
+
+## O briefing por escrito
+
+As sete perguntas não precisam ser respondidas numa conversa. Um `briefing.md` na raiz do projeto
+responde as mesmas coisas de forma assíncrona, e é o formato normal quando o cliente é uma empresa:
+quem passa o material raramente é quem aprova, e as respostas chegam por e-mail e por call.
+
+O modelo está em `templates/briefing.md`. Três coisas para saber sobre ele:
+
+1. **Ele é a entrada, o `cliente.md` é a saída.** O briefing é escrito por gente, aceita campo
+   vazio e texto desorganizado. O `cliente.md` é escrito por você, e é dele que o build lê.
+   Divergindo os dois, o `cliente.md` vence, porque é ele que a troca de cliente da fase 7 lê.
+2. **Leia o `Anexo bruto` no fim dele.** É onde o operador cola o e-mail, a transcrição da call ou
+   o texto da proposta. Metade dos fatos que ninguém preencheu no campo certo está ali.
+3. **A existência do arquivo liga o modo rápido.** Se você achou um `briefing.md`, avise em uma
+   linha e vá para `00-modo-rapido.md`. Não faça as sete perguntas por cima de um documento que
+   já as respondeu.
+
+Campo do briefing em branco não trava o build. Ele vira dedução, quando a linha do nicho permite
+deduzir, ou vira falta declarada, quando é fato verificável.
 
 ## As sete perguntas
 

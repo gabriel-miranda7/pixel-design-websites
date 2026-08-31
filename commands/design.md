@@ -9,7 +9,13 @@ O briefing do operador vem a seguir. Se estiver vazio, peça.
 
 $ARGUMENTS
 
-Rode as fases em ordem:
+**Antes de qualquer coisa, decida o modo.** Entre no modo rápido se os argumentos acima trouxerem
+`--rapido`, "modo rápido", "sem perguntas" ou equivalente, ou se existir um `briefing.md` na raiz
+do projeto. Nesse caso leia `references/00-modo-rapido.md` e siga por ele: ele substitui as fases
+1 e 2, deduz o que a linha do nicho permite, e declara no fim o que deduziu e o que faltou. Nicho
+com conselho de classe roda no modo padrão mesmo com `--rapido`.
+
+Não havendo nada disso, rode as fases em ordem:
 
 1. **Briefing e perguntas** (`references/01-briefing-e-perguntas.md`). Não construa ainda. Faça as
    perguntas, depois ofereça exatamente três direções de estilo tiradas de `data/estilos.csv`,

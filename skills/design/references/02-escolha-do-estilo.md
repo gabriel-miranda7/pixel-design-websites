@@ -58,10 +58,28 @@ DIREÇÃO C. ...
 
 Depois uma linha: "Escolha A, B ou C, ou me diga o que está errado que eu ajusto uma delas."
 
+## No modo rápido, uma direção só
+
+Se o modo rápido está ligado (`00-modo-rapido.md`), esta fase encolhe para três linhas: pegue o
+primeiro estilo de `Estilos Sugeridos` da linha do nicho, escreva por que ele, e siga.
+
+```
+Estilo Confiança Local, paleta P11, fontes F11. É o primeiro sugerido para hidráulica e é o
+padrão de serviço chamado com urgência. Trocar agora custa um minuto. Depois das imagens, custa
+refazer.
+```
+
+Use o segundo da lista, dizendo que foi por isso, quando o briefing contrariar o primeiro: um
+manual de marca que não combina, um site que o cliente odeia naquela direção, um público que não
+bate.
+
+A parada dura não some, ela vira um aviso. A janela de troca barata é a mesma: até as imagens
+entrarem, mudar de direção é trocar cinco hex e uma linha de import.
+
 ## Depois pare
 
-Esta é uma parada dura. Não construa nenhuma das três "só para mostrar". Não construa um híbrido.
-Espere a escolha.
+No modo padrão, esta é uma parada dura. Não construa nenhuma das três "só para mostrar". Não
+construa um híbrido. Espere a escolha.
 
 Se o operador não escolher nada e pedir para você decidir, escolha o primeiro estilo sugerido da
 linha do nicho, diga por quê em uma frase, e avise que dá para trocar na fase 5, antes de entrar
